@@ -1,3 +1,5 @@
+![Profile Views](https://komarev.com/ghpvc/?username=z4idkhan&label=Profile%20Views&color=58a6ff&style=flat-square)
+
 # 💫 Hi 👋, I'm Mohammad Zaid Khan
 **A passionate Backend Engineer || Learning DevOps and AI Technologies **
 
